@@ -4,6 +4,19 @@ Instructions written with generous help from [Jamie Smith](https://github.com/mu
 
 You can use the Docker image for building and debugging while working on your favorite IDE on your local machine. This tutorial will go through setting things up with CLion, a Jetbrains IDE that you have a license to use as a student. Download it [here](https://www.jetbrains.com/clion/download/).
 
+You have a couple options for integrating CLion with the xv6 codebase: CMake or existing Makefiles.
+
+### Makefiles
+
+To set up with the existing xv6 Makefiles, install the [Makefile](https://plugins.jetbrains.com/plugin/9333-makefile-language) extension
+in CLion. The IDE should then automatically detect the project's Makefile and work. After running `make qemu-nox-gdb`, a `.gdbinit` is generated.
+You'll need to remove the following lines for it to work:
+
+![](https://i.imgur.com/qthcc0S.png)
+
+
+### CMake
+
 I'm grateful to [Jamie Smith](https://github.com/multiplemonomials) for setting up a CMake config for the xv6 assignments. You'll need to download the corresponding xv6-clion files [from his fork of xv6](https://github.com/multiplemonomials/xv6-public) and place them in the `xv6-public-master` directory. Please follow his setup guide to [setup CMake for CLion](https://github.com/mit-pdos/xv6-public/pull/117#issue-378691334)
 
 ---
